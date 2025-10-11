@@ -32,7 +32,6 @@ function updateScores(player, opponent) {
     }
 }
 
-
 p1.button.addEventListener('click', function (e) {
     updateScores(p1, p2);
 })
